@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Login Form</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+<div class="form">
+  <h1>Login-Form</h1>
+  <form id="loginForm">
+    <div class="email-input">
+      <input type="email" placeholder="Enter Your Email" class="input" >
+       <div class="error-msg"><span></span></div>
+    </div>
+    <div class="pass-input">
+      <input type="password " placeholder="Enter Your Password" id="password"  class="input">
+      <i class="fa-solid fa-eye-slash" id="not-visible"></i>
+       <div class="error-msg"><span></span></div>
+    </div>
+    <div class="pass-input">
+      <input type="password" placeholder="Confirm Your Password" id="confirm-pass"  class="input">
+      <i class="fa-solid fa-eye-slash" id="hidden"></i>
+       <div class="error-msg"><span></span></div>
+    </div>
+    <div class="forget-pass"><a href="#">Forget Password?</a></div>
+
+    <button type="submit">Login</button>
+    <div class="submission-msg"><span></span></div>
+  </form>
+  <div class="sign-up">
+    <span>Don't Have an account?</span><a href="#">Sign up</a>
+  </div>
+</div>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
